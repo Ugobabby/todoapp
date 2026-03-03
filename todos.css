@@ -1,0 +1,161 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: 'Courier New', Courier, monospace;
+  box-sizing: border-box;
+}
+
+
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 30px;
+  background: linear-gradient(135deg, #153677, #4e085f);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+
+}
+
+.container{
+  background: white;
+  padding: 20px;
+  width: 400px;
+  margin: auto;
+  border-radius: 8px;
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.2) ;
+}
+
+
+.container h2{
+  color: #002765;
+  display: flex ;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  
+  
+}
+
+.container h2 img{
+  width: 30px;
+  margin-left: 10px;
+}
+
+form{
+  display: flex;
+  align-items: center; 
+  width: 100%;
+  padding: 0 10px;
+}
+
+form input{
+  flex: 1;
+  padding: 12px;
+  border: none;
+  background: #f1f1f1;
+  border-radius: 5px;
+  margin-right: 20px;
+}
+
+
+form button{
+  padding: 12px 20px;
+  border: none;
+  background: #0f9d58;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3 ease-in-out;
+}
+
+button:hover{
+  transform: scale(1.1);
+  color: white;
+  background-color: rgb(180, 6, 6);
+  border: none;
+}
+
+
+
+/* Container for each task */
+.task-container {
+  display: flex;                  /* flex layout for li + button */
+  align-items: center;            /* vertically center text and button */
+  justify-content: space-between; /* space between task text and delete button */
+  margin-top: 10px;               /* space between tasks */
+  background-color: #f1f1f1;      /* light gray background */
+  padding: 10px 15px;             /* padding inside container */
+  border-radius: 5px;             /* rounded corners */
+  transition: 0.3s ease;          /* smooth hover effect */
+  position: relative;             /* needed for li::before circle */
+}
+
+ul .task-container li{
+  list-style: none;
+  background: #f1f1f1;
+  padding: 10px 10px 10px 40px;
+  margin-top: 10px;
+  margin-right: 10px;  /* space between text and delete button */
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  position: relative;
+}
+
+ul .task-container li::before{
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 28px;
+  width: 28px;
+  border-radius: 50%;
+  background-image: url(unchecked.png);
+ background-size: cover;
+  background-position: center;
+  transition: 0.2s ease;
+}
+ul .task-container li.checked{
+  color: #555;
+  text-decoration: line-through;
+}
+
+ul .task-container li.checked::before{
+  background-image: url(checkedd.png);
+}
+
+
+
+
+
+
+/* Delete button inside container */
+ ul .task-container button {
+  border: 2px solid black;
+  border-radius: 50%;
+  background-color: white;
+  color: red;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+  
+}
+
+/* Hover effect for delete button */
+.task-container button:hover {
+  background-color: red;
+  color: white;
+  transform: scale(1.2);
+}
