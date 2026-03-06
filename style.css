@@ -116,7 +116,7 @@ ul .task-container li::before{
   height: 28px;
   width: 28px;
   border-radius: 50%;
-  background-image: url(unchecked.png);
+  background-image: url(images/unchecked.png);
  background-size: cover;
   background-position: center;
   transition: 0.2s ease;
@@ -127,7 +127,7 @@ ul .task-container li.checked{
 }
 
 ul .task-container li.checked::before{
-  background-image: url(checkedd.png);
+  background-image: url(images/checkedd.png);
 }
 
 
